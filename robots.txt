@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hcompanyhouse-dotcom.github.io/h-company-house/sitemap.xml
