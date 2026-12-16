@@ -1,7 +1,50 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://hcompanyhouse-dotcom.github.io/h-company-house/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
+
+  <url>
+    <loc>https://hcompanyhouse-dotcom.github.io/h-company-house/daegu.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <url>
+    <loc>https://hcompanyhouse-dotcom.github.io/h-company-house/gyeongsan.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <url>
+    <loc>https://hcompanyhouse-dotcom.github.io/h-company-house/gumi.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <url>
+    <loc>https://hcompanyhouse-dotcom.github.io/h-company-house/pohang.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <url>
+    <loc>https://hcompanyhouse-dotcom.github.io/h-company-house/gyeongju.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <url>
+    <loc>https://hcompanyhouse-dotcom.github.io/h-company-house/gimcheon.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <url>
+    <loc>https://hcompanyhouse-dotcom.github.io/h-company-house/andong.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
+  <url>
+    <loc>https://hcompanyhouse-dotcom.github.io/h-company-house/hyeonpung.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+
 </urlset>
